@@ -1,0 +1,56 @@
+body{
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.container{
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+#lampON{ 
+    display: none;
+}
+#lampOff{
+    display: block;
+}
+
+#lampOff:hover{
+    display: block;
+    cursor: pointer;
+}
+
+#lampQ{
+    display: none;
+}
+
+.container button{
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.container button:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+#reparar{
+    display: none;
+}
+
+#reparar:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
